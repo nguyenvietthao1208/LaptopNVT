@@ -511,7 +511,7 @@ footer{background:var(--sf);border-top:1px solid var(--bd);padding:1.7rem 2rem 1
 </div>
 
 <header class="hdr">
-  <div class="logo" style="cursor:pointer" id="btnLogo"><div class="logo-i">&#128187;</div>Laptop<b>NVT</b></div>
+  <div class="logo"><div class="logo-i">&#128187;</div>Laptop<b>NVT</b></div>
   <div class="sw"><input class="si" id="si" placeholder="Tìm laptop, thương hiệu, cấu hình..."/><button class="sb2" id="btnSearch">&#128269;</button></div>
   <div class="ha">
     <button class="hbtn" id="btnCart"><span class="hi">&#128722;</span><span>Giỏ</span><span class="cn" id="cartBadge">0</span></button>
@@ -1715,7 +1715,7 @@ document.addEventListener('click',function(e){
   }
 
   switch(t.id){
-    case 'btnLogo':location.hash='';showList();break;
+    case 'btnCart':$('cdr').classList.add('show');$('bdrop').classList.add('show');break;
     case 'bdrop':case 'btnCC':$('cdr').classList.remove('show');$('bdrop').classList.remove('show');break;
     case 'navLogin':oM('mLogin');break;
     case 'userBtn':openProfile();break;
